@@ -1,0 +1,93 @@
+# Time between automatic cleanups, in seconds.
+clear-interval-seconds: 600
+
+# Broadcast messages sent to all online players.
+warnings:
+  enabled: true
+  seconds-before: [60, 30, 10, 5]
+  message: "&eClearLag in &c{time}&e."
+  cleared-message: "&aClearLag complete: &e{count} entities removed."
+
+# Protections applied to all entity types.
+protections:
+  ignore-named: true
+  ignore-entities-with-passengers: true
+  ignore-vehicles-with-passengers: true
+  ignore-storage-minecarts: true
+  ignore-vehicles-with-inventory: true
+  minimum-age-seconds: 30
+
+# Each type can be configured independently. Disabled types are never removed.
+# The "annoyance" values (1-5) describe gameplay risk, they do not affect behavior.
+entity-types:
+  ITEM: { enabled: true, annoyance: 1 }
+  EXPERIENCE_ORB: { enabled: true, annoyance: 1 }
+  ARROW: { enabled: false, annoyance: 2 }
+  SPECTRAL_ARROW: { enabled: false, annoyance: 2 }
+  TRIDENT: { enabled: false, annoyance: 4 }
+  SNOWBALL: { enabled: false, annoyance: 1 }
+  ICE_BALL: { enabled: false, annoyance: 1 }
+  EGG: { enabled: false, annoyance: 1 }
+  ENDER_PEARL: { enabled: false, annoyance: 4 }
+  EXPERIENCE_BOTTLE: { enabled: false, annoyance: 1 }
+  SPLASH_POTION: { enabled: false, annoyance: 2 }
+  LINGERING_POTION: { enabled: false, annoyance: 2 }
+  FIREWORK_ROCKET: { enabled: false, annoyance: 3 }
+  LLAMA_SPIT: { enabled: false, annoyance: 1 }
+  SHULKER_BULLET: { enabled: false, annoyance: 2 }
+  WIND_CHARGE: { enabled: false, annoyance: 1 }
+  BREEZE_WIND_CHARGE: { enabled: false, annoyance: 2 }
+  SMALL_FIREBALL: { enabled: false, annoyance: 2 }
+  FIREBALL: { enabled: false, annoyance: 3 }
+  DRAGON_FIREBALL: { enabled: false, annoyance: 3 }
+  WITHER_SKULL: { enabled: false, annoyance: 3 }
+  FISHING_BOBBER: { enabled: false, annoyance: 2 }
+  TNT: { enabled: false, annoyance: 4 }
+  FALLING_BLOCK: { enabled: false, annoyance: 3 }
+  ARMOR_STAND: { enabled: false, annoyance: 5 }
+  GLOW_ITEM_FRAME: { enabled: false, annoyance: 5 }
+  ITEM_FRAME: { enabled: false, annoyance: 5 }
+  PAINTING: { enabled: false, annoyance: 5 }
+  LEASH_KNOT: { enabled: false, annoyance: 4 }
+  CUSHION: { enabled: false, annoyance: 5 }
+  END_CRYSTAL: { enabled: false, annoyance: 5 }
+  MARKER: { enabled: false, annoyance: 5 }
+
+# Concrete wood and bamboo variants are grouped here. The generic BOAT and CHEST_BOAT
+# Bukkit types are intentionally not used. Passenger state is configured independently.
+vehicle-types:
+  boats:
+    empty: { enabled: false, annoyance: 2 }
+    occupied: { enabled: false, annoyance: 5 }
+  chest-boats:
+    empty: { enabled: false, annoyance: 4 }
+    occupied: { enabled: false, annoyance: 5 }
+  minecarts:
+    MINECART:
+      empty: { enabled: false, annoyance: 3 }
+      occupied: { enabled: false, annoyance: 5 }
+    CHEST_MINECART:
+      empty: { enabled: false, annoyance: 5 }
+    FURNACE_MINECART:
+      empty: { enabled: false, annoyance: 3 }
+    TNT_MINECART:
+      empty: { enabled: false, annoyance: 4 }
+    HOPPER_MINECART:
+      empty: { enabled: false, annoyance: 5 }
+    SPAWNER_MINECART:
+      empty: { enabled: false, annoyance: 5 }
+    COMMAND_BLOCK_MINECART:
+      empty: { enabled: false, annoyance: 5 }
+
+# Command message formats. Minecraft color codes using & are supported.
+messages:
+  prefix: "&8[&bClearLag&8] &r"
+  time: "&eNext clear lag in &b{time}&e."
+  forced-started: "&eA forced ClearLag cleanup will run in &c{time}&e."
+  already-scheduled: "&eA clear lag is already scheduled."
+  reloaded: "&aConfiguration reloaded."
+  reload-failed: "&cconfig.yml is invalid, the previous configuration was kept. See the console for details."
+  reload-warnings: "&e{count} configuration problem(s) found. See the console for details."
+  no-permission: "&cYou do not have permission."
+  invalid-usage: "&cUsage: /clearlag <time|clear [cooldown]|reload>"
+  invalid-cooldown: "&cCooldown must be a number of seconds between 0 and 3600."
