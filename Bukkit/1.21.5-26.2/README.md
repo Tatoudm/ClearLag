@@ -20,7 +20,7 @@ A configurable entity cleanup plugin for Bukkit (CraftBukkit) 1.21.5 to 26.2. Cl
 
 ## Installation
 
-1. Download `ClearLag-1.0.0-bukkit-mc1.21.5-26.2.jar` from the GitHub Releases page.
+1. Download `ClearLag-1.1.0-bukkit-mc1.21.5-26.2.jar` from the GitHub Releases page.
 2. Put the JAR in your server's `plugins` folder.
 3. Start the server once to create `plugins/ClearLag/config.yml`.
 4. Edit the config as needed, then run `/clearlagreload`.

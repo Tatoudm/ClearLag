@@ -20,7 +20,7 @@ A configurable entity cleanup plugin for Spigot 1.21 to 1.21.1. ClearLag removes
 
 ## Installation
 
-1. Download `ClearLag-1.0.0-spigot-mc1.21-1.21.1.jar` from the GitHub Releases page.
+1. Download `ClearLag-1.1.0-spigot-mc1.21-1.21.1.jar` from the GitHub Releases page.
 2. Put the JAR in your server's `plugins` folder.
 3. Start the server once to create `plugins/ClearLag/config.yml`.
 4. Edit the config as needed, then run `/clearlagreload`.

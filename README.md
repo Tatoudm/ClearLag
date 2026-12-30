@@ -17,53 +17,53 @@ Pick the JAR that matches your server software and Minecraft version. All files 
 
 | Minecraft version | Java | Download | Source |
 | --- | --- | --- | --- |
-| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-paper-mc26.4-26.4.1.jar) | [`Paper/26.4-26.4.1`](Paper/26.4-26.4.1) |
-| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-paper-mc26.3.jar) | [`Paper/26.3`](Paper/26.3) |
-| 1.21.5 to 1.21.11, 26.1.1 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-paper-mc1.21.5-26.2.jar) | [`Paper/1.21.5-26.2`](Paper/1.21.5-26.2) |
-| 1.21.3 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-paper-mc1.21.3-1.21.4.jar) | [`Paper/1.21.3-1.21.4`](Paper/1.21.3-1.21.4) |
-| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-paper-mc1.21-1.21.1.jar) | [`Paper/1.21-1.21.1`](Paper/1.21-1.21.1) |
+| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-paper-mc26.4-26.4.1.jar) | [`Paper/26.4-26.4.1`](Paper/26.4-26.4.1) |
+| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-paper-mc26.3.jar) | [`Paper/26.3`](Paper/26.3) |
+| 1.21.5 to 1.21.11, 26.1.1 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-paper-mc1.21.5-26.2.jar) | [`Paper/1.21.5-26.2`](Paper/1.21.5-26.2) |
+| 1.21.3 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-paper-mc1.21.3-1.21.4.jar) | [`Paper/1.21.3-1.21.4`](Paper/1.21.3-1.21.4) |
+| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-paper-mc1.21-1.21.1.jar) | [`Paper/1.21-1.21.1`](Paper/1.21-1.21.1) |
 
 ### Purpur
 
 | Minecraft version | Java | Download | Source |
 | --- | --- | --- | --- |
-| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-purpur-mc26.4-26.4.1.jar) | [`Purpur/26.4-26.4.1`](Purpur/26.4-26.4.1) |
-| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-purpur-mc26.3.jar) | [`Purpur/26.3`](Purpur/26.3) |
-| 1.21.5 to 1.21.11, 26.1.2, 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-purpur-mc1.21.5-26.2.jar) | [`Purpur/1.21.5-26.2`](Purpur/1.21.5-26.2) |
-| 1.21.3 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-purpur-mc1.21.3-1.21.4.jar) | [`Purpur/1.21.3-1.21.4`](Purpur/1.21.3-1.21.4) |
-| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-purpur-mc1.21-1.21.1.jar) | [`Purpur/1.21-1.21.1`](Purpur/1.21-1.21.1) |
+| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-purpur-mc26.4-26.4.1.jar) | [`Purpur/26.4-26.4.1`](Purpur/26.4-26.4.1) |
+| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-purpur-mc26.3.jar) | [`Purpur/26.3`](Purpur/26.3) |
+| 1.21.5 to 1.21.11, 26.1.2, 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-purpur-mc1.21.5-26.2.jar) | [`Purpur/1.21.5-26.2`](Purpur/1.21.5-26.2) |
+| 1.21.3 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-purpur-mc1.21.3-1.21.4.jar) | [`Purpur/1.21.3-1.21.4`](Purpur/1.21.3-1.21.4) |
+| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-purpur-mc1.21-1.21.1.jar) | [`Purpur/1.21-1.21.1`](Purpur/1.21-1.21.1) |
 
 ### Spigot
 
 | Minecraft version | Java | Download | Source |
 | --- | --- | --- | --- |
-| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-spigot-mc26.4-26.4.1.jar) | [`Spigot/26.4-26.4.1`](Spigot/26.4-26.4.1) |
-| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-spigot-mc26.3.jar) | [`Spigot/26.3`](Spigot/26.3) |
-| 1.21.5 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-spigot-mc1.21.5-26.2.jar) | [`Spigot/1.21.5-26.2`](Spigot/1.21.5-26.2) |
-| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-spigot-mc1.21.2-1.21.4.jar) | [`Spigot/1.21.2-1.21.4`](Spigot/1.21.2-1.21.4) |
-| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-spigot-mc1.21-1.21.1.jar) | [`Spigot/1.21-1.21.1`](Spigot/1.21-1.21.1) |
+| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-spigot-mc26.4-26.4.1.jar) | [`Spigot/26.4-26.4.1`](Spigot/26.4-26.4.1) |
+| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-spigot-mc26.3.jar) | [`Spigot/26.3`](Spigot/26.3) |
+| 1.21.5 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-spigot-mc1.21.5-26.2.jar) | [`Spigot/1.21.5-26.2`](Spigot/1.21.5-26.2) |
+| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-spigot-mc1.21.2-1.21.4.jar) | [`Spigot/1.21.2-1.21.4`](Spigot/1.21.2-1.21.4) |
+| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-spigot-mc1.21-1.21.1.jar) | [`Spigot/1.21-1.21.1`](Spigot/1.21-1.21.1) |
 
 ### Bukkit (CraftBukkit)
 
 | Minecraft version | Java | Download | Source |
 | --- | --- | --- | --- |
-| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-bukkit-mc26.4-26.4.1.jar) | [`Bukkit/26.4-26.4.1`](Bukkit/26.4-26.4.1) |
-| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-bukkit-mc26.3.jar) | [`Bukkit/26.3`](Bukkit/26.3) |
-| 1.21.5 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-bukkit-mc1.21.5-26.2.jar) | [`Bukkit/1.21.5-26.2`](Bukkit/1.21.5-26.2) |
-| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-bukkit-mc1.21.2-1.21.4.jar) | [`Bukkit/1.21.2-1.21.4`](Bukkit/1.21.2-1.21.4) |
-| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-bukkit-mc1.21-1.21.1.jar) | [`Bukkit/1.21-1.21.1`](Bukkit/1.21-1.21.1) |
+| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-bukkit-mc26.4-26.4.1.jar) | [`Bukkit/26.4-26.4.1`](Bukkit/26.4-26.4.1) |
+| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-bukkit-mc26.3.jar) | [`Bukkit/26.3`](Bukkit/26.3) |
+| 1.21.5 to 26.2 | 21 (25 for 26.x) | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-bukkit-mc1.21.5-26.2.jar) | [`Bukkit/1.21.5-26.2`](Bukkit/1.21.5-26.2) |
+| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-bukkit-mc1.21.2-1.21.4.jar) | [`Bukkit/1.21.2-1.21.4`](Bukkit/1.21.2-1.21.4) |
+| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-bukkit-mc1.21-1.21.1.jar) | [`Bukkit/1.21-1.21.1`](Bukkit/1.21-1.21.1) |
 
 ### Fabric
 
 | Minecraft version | Java | Download | Source |
 | --- | --- | --- | --- |
-| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc26.4-26.4.1.jar) | [`Fabric/26.4-26.4.1`](Fabric/26.4-26.4.1) |
-| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc26.3.jar) | [`Fabric/26.3`](Fabric/26.3) |
-| 26.1 to 26.2 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc26.1-26.2.jar) | [`Fabric/26.1-26.2`](Fabric/26.1-26.2) |
-| 1.21.11 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc1.21.11.jar) | [`Fabric/1.21.11`](Fabric/1.21.11) |
-| 1.21.5 to 1.21.10 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc1.21.5-1.21.10.jar) | [`Fabric/1.21.5-1.21.10`](Fabric/1.21.5-1.21.10) |
-| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc1.21.2-1.21.4.jar) | [`Fabric/1.21.2-1.21.4`](Fabric/1.21.2-1.21.4) |
-| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.0.0/ClearLag-1.0.0-fabric-mc1.21-1.21.1.jar) | [`Fabric/1.21-1.21.1`](Fabric/1.21-1.21.1) |
+| 26.4 to 26.4.1 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc26.4-26.4.1.jar) | [`Fabric/26.4-26.4.1`](Fabric/26.4-26.4.1) |
+| 26.3 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc26.3.jar) | [`Fabric/26.3`](Fabric/26.3) |
+| 26.1 to 26.2 | 25 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc26.1-26.2.jar) | [`Fabric/26.1-26.2`](Fabric/26.1-26.2) |
+| 1.21.11 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc1.21.11.jar) | [`Fabric/1.21.11`](Fabric/1.21.11) |
+| 1.21.5 to 1.21.10 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc1.21.5-1.21.10.jar) | [`Fabric/1.21.5-1.21.10`](Fabric/1.21.5-1.21.10) |
+| 1.21.2 to 1.21.4 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc1.21.2-1.21.4.jar) | [`Fabric/1.21.2-1.21.4`](Fabric/1.21.2-1.21.4) |
+| 1.21 to 1.21.1 | 21 | [JAR](https://github.com/Tatoudm/ClearLag/releases/download/v1.1.0/ClearLag-1.1.0-fabric-mc1.21-1.21.1.jar) | [`Fabric/1.21-1.21.1`](Fabric/1.21-1.21.1) |
 
 ## Installation
 

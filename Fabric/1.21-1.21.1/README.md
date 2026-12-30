@@ -23,7 +23,7 @@ Only the server needs the mod. It also works in single-player and LAN worlds whe
 
 ## Installation
 
-1. Download `ClearLag-1.0.0-fabric-mc1.21-1.21.1.jar` from the GitHub Releases page.
+1. Download `ClearLag-1.1.0-fabric-mc1.21-1.21.1.jar` from the GitHub Releases page.
 2. Put the JAR and Fabric API in your server's `mods` folder.
 3. Start the server once to create `config/clearlag/config.yml`.
 4. Edit the config as needed, then run `/clearlagreload`.

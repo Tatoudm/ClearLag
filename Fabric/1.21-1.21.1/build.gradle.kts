@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "fr.tatoudm.clearlag"
-version = "1.0.0"
+version = "1.1.0"
 
 fun prop(name: String) = providers.gradleProperty(name).get()
 
