@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "clearlag",
+  "version": "${version}",
+  "name": "ClearLag",
+  "description": "Cleans up ground entities with configurable rules.",
+  "authors": ["tatoudm"],
+  "contact": {
+    "sources": "https://github.com/Tatoudm/ClearLag"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.tatoudm.clearlag.ClearLagMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21 <=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
